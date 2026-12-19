@@ -36,9 +36,7 @@ picture {
   width: 100%;
 }
 
-.domain-card picture,
-.project-hero-meta picture,
-.project-hero-logos picture {
+.domain-card picture {
   display: inline-block;
   width: auto;
 }
