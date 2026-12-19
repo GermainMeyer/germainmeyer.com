@@ -32,7 +32,19 @@ img {
 }
 
 picture {
-  display: contents;
+  display: block;
+  width: 100%;
+}
+
+.domain-card picture,
+.project-hero-meta picture,
+.project-hero-logos picture {
+  display: inline-block;
+  width: auto;
+}
+
+.other-project-media picture {
+  height: 100%;
 }
 
 a {
@@ -336,8 +348,7 @@ main {
 
 .bio-photo img {
   width: 100%;
-  aspect-ratio: 1 / 1.2;
-  object-fit: cover;
+  height: auto;
   display: block;
   border: 1px solid var(--line);
 }
