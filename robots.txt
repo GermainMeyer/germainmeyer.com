@@ -1,2 +1,3 @@
 User-agent: *
+Allow: /images/main-1600.jpg
 Disallow: /images/
