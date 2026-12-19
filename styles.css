@@ -31,6 +31,10 @@ img {
   max-width: 100%;
 }
 
+picture {
+  display: contents;
+}
+
 a {
   color: inherit;
 }
